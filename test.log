@@ -1,8 +1,0 @@
-Testing 3: PUT /api/news/7
-{"success":true,"message":"Berita berhasil diubah","data":{"id":7,"title":"Test Title Article UPDATED","content":"Test content 123","author":"Test Author","thumbnail":"public/uploads/1773476121207-929759183.jpg","published":false,"createdAt":"2026-03-14T08:15:05.772Z","updatedAt":"2026-03-14T08:15:21.211Z"}}
-Testing 5: PATCH /api/news/7/publish
-{"success":true,"message":"Berita berhasil dirilis","data":{"id":7,"title":"Test Title Article UPDATED","content":"Test content 123","author":"Test Author","thumbnail":"public/uploads/1773476121207-929759183.jpg","published":true,"createdAt":"2026-03-14T08:15:05.772Z","updatedAt":"2026-03-14T08:15:21.261Z"}}
-Testing 6: GET /api/news search
-{"success":true,"message":"Berhasil mengambil daftar berita rilis","data":[{"id":7,"title":"Test Title Article UPDATED","content":"Test content 123","author":"Test Author","thumbnail":"public/uploads/1773476121207-929759183.jpg","published":true,"createdAt":"2026-03-14T08:15:05.772Z","updatedAt":"2026-03-14T08:15:21.261Z"}]}
-Testing 4: DELETE /api/news/7
-{"success":true,"message":"Berita berhasil dihapus"}
